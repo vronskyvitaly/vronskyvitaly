@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vitali+Vronski+%F0%9F%91%8B;Full-Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Python;Building+things+for+the+web" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vitali+Vronski+%F0%9F%91%8B;Full-Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Python;Building+things+for+the+web" alt="Typing SVG" />
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 ## About me
 
-Full-Stack developer with a primary focus on **React / Next.js / Nest.js**, production experience across the entire stack — from to REST APIs, databases, and server deployment.
+Full-Stack developer with a primary focus on **React / Next.js / Nest.js**, production experience across the entire stack — from UI to REST APIs, real-time WebSockets, databases, and server deployment.
 
 I ship complete products end-to-end. My portfolio includes **8 production projects**: e-commerce platforms with AI assistants and mobile apps, SaaS tools, business automation systems, and landing pages with real traffic.
 
@@ -23,8 +23,18 @@ I ship complete products end-to-end. My portfolio includes **8 production projec
 
 - **Full-cycle ownership** — I take a product from Figma prototype to deployed production without gaps between roles
 - **AI integration** — I build real AI-powered features: GPT bots, Claude-based automation, n8n workflows that save teams hours per week
-- **Mobile when needed** — React Native + Expo, same product discipline
+- **Real-time** — Socket.IO chats, live counters and notifications on top of NestJS
+- **Mobile apps in production** — React Native + Expo, EAS Build, push notifications; two apps published in the App Store
 - **Infrastructure literacy** — Docker, Nginx, CI/CD, Linux; I don't stop at `npm run build`
+
+### Featured project — Customs Broker platform
+
+A full product for a customs broker: workplace for employees, client portal and two mobile apps on one API.
+
+- **API** — NestJS, Prisma, PostgreSQL, Socket.IO, S3: shipments with clearance stages, documents, tasks, roles and access isolation between companies
+- **Real-time chats** — client ↔ broker chat per shipment, internal team chat, live unread counters and notifications over WebSockets
+- **Web** — two Next.js apps: employee workplace (mobile-first, works like an app) and client portal
+- **Mobile** — two Expo (React Native) apps for iOS and Android: *Customs Broker* for clients and *Workplace* for employees, published via EAS Build / EAS Submit, push notifications through Expo Push
 
 > Open to **full-time positions** (remote / relocation) and serious freelance projects. I respond fast.
 
